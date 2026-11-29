@@ -211,7 +211,7 @@ export default function Dashboard() {
       <Sidebar />
 
       {/* Main content */}
-      <div className="min-h-screen lg:ml-[260px]">
+      <div className="min-h-screen lg:ml-65">
         {/* Top navigation */}
         <Topbar />
 
