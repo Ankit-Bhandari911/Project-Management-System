@@ -7,10 +7,10 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 
-import Sidebar from "../components/layouts/sidebar";
+import Sidebar from "../components/layouts/Sidebar";
 import Topbar from "../components/layouts/Topbar";
 
-import StatCard from "../components/dashboard/Statcard";
+import StatCard from "../components/dashboard/StatCard";
 import ProjectCard from "../components/dashboard/ProjectCard";
 import TaskList from "../components/dashboard/TaskList";
 import ActivityFeed from "../components/dashboard/ActivityFeed";

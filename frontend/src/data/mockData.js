@@ -1,0 +1,105 @@
+export const initialProjects = [
+  {
+    id: 1,
+    name: "Website Redesign",
+    description:
+      "Redesign the company website with a modern interface and improved user experience.",
+    color: "#7562D9",
+    status: "In Progress",
+    progress: 75,
+    startDate: "2026-11-01",
+    dueDate: "2026-12-15",
+    members: [
+      { name: "Sarah Johnson", initials: "SJ", color: "#E8DDFB" },
+      { name: "Mike Chen", initials: "MC", color: "#D9EAFB" },
+      { name: "Alex Morgan", initials: "AM", color: "#FBE4D8" },
+    ],
+    tasks: 24,
+    completedTasks: 18,
+  },
+  {
+    id: 2,
+    name: "Mobile Application",
+    description:
+      "Develop a cross-platform mobile application for our customers.",
+    color: "#16A37B",
+    status: "In Progress",
+    progress: 45,
+    startDate: "2026-10-20",
+    dueDate: "2027-01-20",
+    members: [
+      { name: "John Smith", initials: "JS", color: "#D9F4E9" },
+      { name: "Sarah Johnson", initials: "SJ", color: "#E8DDFB" },
+    ],
+    tasks: 32,
+    completedTasks: 14,
+  },
+  {
+    id: 3,
+    name: "Marketing Campaign",
+    description:
+      "Plan and execute the upcoming digital marketing campaign.",
+    color: "#E9A23B",
+    status: "Completed",
+    progress: 100,
+    startDate: "2026-09-01",
+    dueDate: "2026-11-20",
+    members: [
+      { name: "Alex Morgan", initials: "AM", color: "#FBE4D8" },
+      { name: "Mike Chen", initials: "MC", color: "#D9EAFB" },
+    ],
+    tasks: 18,
+    completedTasks: 18,
+  },
+  {
+    id: 4,
+    name: "Customer Portal",
+    description:
+      "Build a customer portal for account management and support requests.",
+    color: "#E66B85",
+    status: "Planning",
+    progress: 10,
+    startDate: "2026-11-15",
+    dueDate: "2027-02-28",
+    members: [
+      { name: "Sarah Johnson", initials: "SJ", color: "#E8DDFB" },
+      { name: "John Smith", initials: "JS", color: "#D9F4E9" },
+    ],
+    tasks: 20,
+    completedTasks: 2,
+  },
+  {
+    id: 5,
+    name: "Brand Identity",
+    description:
+      "Create a consistent visual identity and brand guidelines.",
+    color: "#3994D6",
+    status: "In Progress",
+    progress: 60,
+    startDate: "2026-10-10",
+    dueDate: "2026-12-10",
+    members: [
+      { name: "Mike Chen", initials: "MC", color: "#D9EAFB" },
+      { name: "Alex Morgan", initials: "AM", color: "#FBE4D8" },
+    ],
+    tasks: 15,
+    completedTasks: 9,
+  },
+  {
+    id: 6,
+    name: "Internal Dashboard",
+    description:
+      "Develop an internal dashboard for business reporting and analytics.",
+    color: "#9563C7",
+    status: "On Hold",
+    progress: 30,
+    startDate: "2026-10-25",
+    dueDate: "2027-01-10",
+    members: [
+      { name: "John Smith", initials: "JS", color: "#D9F4E9" },
+      { name: "Sarah Johnson", initials: "SJ", color: "#E8DDFB" },
+    ],
+    tasks: 25,
+    completedTasks: 8,
+  },
+];
