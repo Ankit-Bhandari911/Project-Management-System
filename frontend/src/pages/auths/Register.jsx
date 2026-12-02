@@ -96,7 +96,7 @@ function Register() {
               value={formData.name}
               onChange={handleChange}
               placeholder="John Doe"
-              className="w-full pl-11 pr-4 py-3 border border-gray-200 rounded-xl outline-none focus:border-[#7562D9] focus:ring-4 focus:ring-[#7562D9]/10"
+              className="w-full pl-11 pr-4 py-3 border border-gray-200 rounded-xl outline-none focus:border-[#1E3B2F] focus:ring-4 focus:ring-[#1E3B2F]/10"
             />
           </div>
 
@@ -123,7 +123,7 @@ function Register() {
               value={formData.email}
               onChange={handleChange}
               placeholder="you@example.com"
-              className="w-full pl-11 pr-4 py-3 border border-gray-200 rounded-xl outline-none focus:border-[#7562D9] focus:ring-4 focus:ring-[#7562D9]/10"
+              className="w-full pl-11 pr-4 py-3 border border-gray-200 rounded-xl outline-none focus:border-[#1E3B2F] focus:ring-4 focus:ring-[#1E3B2F]/10"
             />
           </div>
 
@@ -150,7 +150,7 @@ function Register() {
               value={formData.password}
               onChange={handleChange}
               placeholder="At least 8 characters"
-              className="w-full pl-11 pr-12 py-3 border border-gray-200 rounded-xl outline-none focus:border-[#7562D9] focus:ring-4 focus:ring-[#7562D9]/10"
+              className="w-full pl-11 pr-12 py-3 border border-gray-200 rounded-xl outline-none focus:border-[#1E3B2F] focus:ring-4 focus:ring-[#1E3B2F]/10"
             />
 
             <button
@@ -186,7 +186,7 @@ function Register() {
               value={formData.confirmPassword}
               onChange={handleChange}
               placeholder="Re-enter your password"
-              className="w-full pl-11 pr-4 py-3 border border-gray-200 rounded-xl outline-none focus:border-[#7562D9] focus:ring-4 focus:ring-[#7562D9]/10"
+              className="w-full pl-11 pr-4 py-3 border border-gray-200 rounded-xl outline-none focus:border-[#1E3B2F] focus:ring-4 focus:ring-[#1E3B2F]/10"
             />
           </div>
 
@@ -199,7 +199,7 @@ function Register() {
 
         <button
           type="submit"
-          className="w-full bg-[#7562D9] hover:bg-[#6250C7] text-white font-semibold py-3 rounded-xl transition shadow-lg shadow-[#7562D9]/20"
+          className="w-full bg-[#1E3B2F] hover:bg-[#152B21] text-white font-semibold py-3 rounded-xl transition shadow-lg shadow-[#1E3B2F]/20"
         >
           Create account
         </button>
@@ -209,7 +209,7 @@ function Register() {
         Already have an account?{" "}
         <Link
           to="/login"
-          className="font-semibold text-[#7562D9] hover:text-[#5945C4]"
+          className="font-semibold text-[#1E3B2F] hover:text-[#152B21]"
         >
           Sign in
         </Link>

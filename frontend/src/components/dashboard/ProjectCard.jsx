@@ -51,7 +51,7 @@ export default function ProjectCard({
               ? "bg-emerald-50 text-emerald-600"
               : status === "On Hold"
                 ? "bg-amber-50 text-amber-600"
-                : "bg-indigo-50 text-indigo-600"
+                : "bg-[#F4EAD5] text-[#1E3B2F]"
           }`}
         >
           {status}

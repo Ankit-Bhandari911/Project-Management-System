@@ -32,15 +32,15 @@ function ProjectDetails() {
 
   if (!project) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-[#F8F9FC] p-6">
+      <div className="min-h-screen flex items-center justify-center bg-[#F6F7EB] p-6">
         <div className="text-center">
-          <h1 className="text-2xl font-bold text-[#202438]">
+          <h1 className="text-2xl font-bold text-[#1E3B2F]">
             Project not found
           </h1>
 
           <Link
             to="/projects"
-            className="inline-block mt-4 text-[#7562D9] font-semibold"
+            className="inline-block mt-4 text-[#1E3B2F] font-semibold"
           >
             Back to projects
           </Link>
@@ -96,7 +96,7 @@ function ProjectDetails() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F8F9FC]">
+    <div className="min-h-screen bg-[#F6F7EB]">
       <Sidebar />
 
       <div className="lg:ml-64 min-h-screen">
@@ -106,7 +106,7 @@ function ProjectDetails() {
           {/* Back button */}
           <Link
             to="/projects"
-            className="inline-flex items-center gap-2 text-sm text-gray-500 hover:text-[#7562D9] mb-6"
+            className="inline-flex items-center gap-2 text-sm text-gray-500 hover:text-[#1E3B2F] mb-6"
           >
             <ArrowLeft size={17} />
             Back to projects
@@ -131,11 +131,11 @@ function ProjectDetails() {
                 </div>
 
                 <div>
-                  <span className="text-xs font-semibold text-[#7562D9]">
+                  <span className="text-xs font-semibold text-[#1E3B2F]">
                     PROJECT DETAILS
                   </span>
 
-                  <h1 className="text-2xl sm:text-3xl font-bold text-[#202438] mt-1">
+                  <h1 className="text-2xl sm:text-3xl font-bold text-[#1E3B2F] mt-1">
                     {project.name}
                   </h1>
 
@@ -145,7 +145,7 @@ function ProjectDetails() {
                 </div>
               </div>
 
-              <span className="px-3 py-1.5 rounded-full text-xs font-semibold bg-purple-50 text-[#7562D9] whitespace-nowrap">
+              <span className="px-3 py-1.5 rounded-full text-xs font-semibold bg-[#F4EAD5] text-[#1E3B2F] whitespace-nowrap">
                 {project.status}
               </span>
             </div>
@@ -158,7 +158,7 @@ function ProjectDetails() {
                   Total tasks
                 </div>
 
-                <p className="text-2xl font-bold text-[#202438] mt-3">
+                <p className="text-2xl font-bold text-[#1E3B2F] mt-3">
                   {totalTasks}
                 </p>
               </div>
@@ -169,7 +169,7 @@ function ProjectDetails() {
                   Completed tasks
                 </div>
 
-                <p className="text-2xl font-bold text-[#202438] mt-3">
+                <p className="text-2xl font-bold text-[#1E3B2F] mt-3">
                   {completedTasks}
                 </p>
               </div>
@@ -180,7 +180,7 @@ function ProjectDetails() {
                   Progress
                 </div>
 
-                <p className="text-2xl font-bold text-[#202438] mt-3">
+                <p className="text-2xl font-bold text-[#1E3B2F] mt-3">
                   {progress}%
                 </p>
               </div>
@@ -189,7 +189,7 @@ function ProjectDetails() {
             {/* Progress bar */}
             <div className="mt-8">
               <div className="flex justify-between text-sm mb-3">
-                <span className="font-semibold text-[#202438]">
+                <span className="font-semibold text-[#1E3B2F]">
                   Project progress
                 </span>
 
@@ -215,7 +215,7 @@ function ProjectDetails() {
                   Start date
                 </div>
 
-                <p className="font-semibold text-[#202438] mt-2">
+                <p className="font-semibold text-[#1E3B2F] mt-2">
                   {project.startDate || "Not set"}
                 </p>
               </div>
@@ -226,7 +226,7 @@ function ProjectDetails() {
                   Due date
                 </div>
 
-                <p className="font-semibold text-[#202438] mt-2">
+                <p className="font-semibold text-[#1E3B2F] mt-2">
                   {project.dueDate || "Not set"}
                 </p>
               </div>
@@ -237,7 +237,7 @@ function ProjectDetails() {
               <div className="flex items-center gap-2 mb-4">
                 <Users size={18} className="text-gray-500" />
 
-                <h2 className="font-semibold text-[#202438]">
+                <h2 className="font-semibold text-[#1E3B2F]">
                   Project members
                 </h2>
               </div>
@@ -276,7 +276,7 @@ function ProjectDetails() {
           <div className="bg-white border border-gray-100 rounded-2xl p-6 sm:p-8 shadow-sm mt-6">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
               <div>
-                <h2 className="text-xl font-bold text-[#202438]">
+                <h2 className="text-xl font-bold text-[#1E3B2F]">
                   Project Tasks
                 </h2>
 
@@ -287,7 +287,7 @@ function ProjectDetails() {
 
               <button
                 onClick={() => setIsTaskModalOpen(true)}
-                className="inline-flex items-center justify-center gap-2 bg-[#7562D9] hover:bg-[#6551C7] text-white px-4 py-2.5 rounded-xl text-sm font-semibold transition"
+                className="inline-flex items-center justify-center gap-2 bg-[#1E3B2F] hover:bg-[#152B21] text-white px-4 py-2.5 rounded-xl text-sm font-semibold transition"
               >
                 <Plus size={18} />
                 Add Task
@@ -308,11 +308,11 @@ function ProjectDetails() {
               </div>
             ) : (
               <div className="text-center py-12 bg-gray-50 rounded-xl">
-                <div className="w-14 h-14 rounded-full bg-purple-100 text-[#7562D9] flex items-center justify-center mx-auto mb-4">
+                <div className="w-14 h-14 rounded-full bg-[#F4EAD5] text-[#1E3B2F] flex items-center justify-center mx-auto mb-4">
                   <ListTodo size={25} />
                 </div>
 
-                <h3 className="font-semibold text-[#202438]">No tasks yet</h3>
+                <h3 className="font-semibold text-[#1E3B2F]">No tasks yet</h3>
 
                 <p className="text-sm text-gray-500 mt-2">
                   Start organizing your project by adding your first task.
@@ -320,7 +320,7 @@ function ProjectDetails() {
 
                 <button
                   onClick={() => setIsTaskModalOpen(true)}
-                  className="mt-5 text-sm font-semibold text-[#7562D9] hover:text-purple-800"
+                  className="mt-5 text-sm font-semibold text-[#1E3B2F] hover:text-[#152B21]"
                 >
                   + Create your first task
                 </button>

@@ -4,7 +4,7 @@ import { X } from "lucide-react";
 const emptyForm = {
   name: "",
   description: "",
-  color: "#7562D9",
+  color: "#1E3B2F",
   status: "Planning",
   startDate: "",
   dueDate: "",
@@ -16,7 +16,7 @@ function ProjectModal({ isOpen, onClose, onSave, project }) {
       ? {
           name: project.name || "",
           description: project.description || "",
-          color: project.color || "#7562D9",
+          color: project.color || "#1E3B2F",
           status: project.status || "Planning",
           startDate: project.startDate || "",
           dueDate: project.dueDate || "",
@@ -60,7 +60,7 @@ function ProjectModal({ isOpen, onClose, onSave, project }) {
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-[#202438]/50 flex items-center justify-center p-4"
+      className="fixed inset-0 z-50 bg-[#1E3B2F]/50 flex items-center justify-center p-4"
       onMouseDown={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
@@ -68,7 +68,7 @@ function ProjectModal({ isOpen, onClose, onSave, project }) {
       <div className="bg-white w-full max-w-xl rounded-2xl shadow-2xl max-h-[90vh] overflow-y-auto">
         <div className="flex items-center justify-between p-6 border-b border-gray-100">
           <div>
-            <h2 className="text-xl font-bold text-[#202438]">
+            <h2 className="text-xl font-bold text-[#1E3B2F]">
               {project ? "Edit project" : "Create new project"}
             </h2>
             <p className="text-sm text-gray-500 mt-1">
@@ -100,7 +100,7 @@ function ProjectModal({ isOpen, onClose, onSave, project }) {
               value={formData.name}
               onChange={handleChange}
               placeholder="e.g. Website Redesign"
-              className="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-[#7562D9] focus:ring-4 focus:ring-[#7562D9]/10"
+              className="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-[#1E3B2F] focus:ring-4 focus:ring-[#1E3B2F]/10"
             />
           </div>
 
@@ -115,7 +115,7 @@ function ProjectModal({ isOpen, onClose, onSave, project }) {
               onChange={handleChange}
               rows={3}
               placeholder="What is this project about?"
-              className="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none resize-none focus:border-[#7562D9] focus:ring-4 focus:ring-[#7562D9]/10"
+              className="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none resize-none focus:border-[#1E3B2F] focus:ring-4 focus:ring-[#1E3B2F]/10"
             />
           </div>
 
@@ -129,7 +129,7 @@ function ProjectModal({ isOpen, onClose, onSave, project }) {
                 name="status"
                 value={formData.status}
                 onChange={handleChange}
-                className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white outline-none focus:border-[#7562D9]"
+                className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white outline-none focus:border-[#1E3B2F]"
               >
                 <option>Planning</option>
                 <option>In Progress</option>
@@ -167,7 +167,7 @@ function ProjectModal({ isOpen, onClose, onSave, project }) {
                 name="startDate"
                 value={formData.startDate}
                 onChange={handleChange}
-                className="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-[#7562D9]"
+                className="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-[#1E3B2F]"
               />
             </div>
 
@@ -182,7 +182,7 @@ function ProjectModal({ isOpen, onClose, onSave, project }) {
                 value={formData.dueDate}
                 onChange={handleChange}
                 min={formData.startDate || undefined}
-                className="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-[#7562D9]"
+                className="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-[#1E3B2F]"
               />
             </div>
           </div>
@@ -204,7 +204,7 @@ function ProjectModal({ isOpen, onClose, onSave, project }) {
 
             <button
               type="submit"
-              className="px-5 py-2.5 rounded-xl bg-[#7562D9] text-white font-semibold hover:bg-[#6250C7]"
+              className="px-5 py-2.5 rounded-xl bg-[#1E3B2F] text-white font-semibold hover:bg-[#152B21]"
             >
               {project ? "Save changes" : "Create project"}
             </button>

@@ -58,7 +58,7 @@ function TaskModal({ isOpen, onClose, onSave }) {
               value={title}
               onChange={(e) => setTitle(e.target.value)}
               placeholder="Enter task name"
-              className="w-full border border-gray-200 rounded-lg px-4 py-3 outline-none focus:border-purple-500"
+              className="w-full border border-gray-200 rounded-lg px-4 py-3 outline-none focus:border-[#1E3B2F]"
               required
               autoFocus
             />
@@ -73,7 +73,7 @@ function TaskModal({ isOpen, onClose, onSave }) {
               type="date"
               value={dueDate}
               onChange={(e) => setDueDate(e.target.value)}
-              className="w-full border border-gray-200 rounded-lg px-4 py-3 outline-none focus:border-purple-500"
+              className="w-full border border-gray-200 rounded-lg px-4 py-3 outline-none focus:border-[#1E3B2F]"
             />
           </div>
 
@@ -88,7 +88,7 @@ function TaskModal({ isOpen, onClose, onSave }) {
 
             <button
               type="submit"
-              className="px-5 py-2.5 rounded-lg bg-purple-600 text-white hover:bg-purple-700"
+              className="px-5 py-2.5 rounded-lg bg-[#1E3B2F] text-white hover:bg-[#152B21]"
             >
               Add Task
             </button>

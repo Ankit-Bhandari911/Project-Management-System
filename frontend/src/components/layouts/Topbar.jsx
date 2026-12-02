@@ -42,7 +42,7 @@ export default function Topbar() {
         <div className="hidden h-8 w-px bg-gray-200 sm:block" />
 
         <button className="flex items-center gap-2">
-          <div className="flex h-9 w-9 items-center justify-center rounded-full bg-indigo-100 text-sm font-bold text-indigo-700">
+          <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#F4EAD5] text-sm font-bold text-[#1E3B2F]">
             JD
           </div>
 

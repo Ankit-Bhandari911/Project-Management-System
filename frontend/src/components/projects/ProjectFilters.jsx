@@ -21,7 +21,7 @@ function ProjectFilters({
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder="Search projects..."
-          className="w-full pl-11 pr-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#7562D9]"
+          className="w-full pl-11 pr-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#1E3B2F]"
         />
       </div>
 
@@ -35,7 +35,7 @@ function ProjectFilters({
           <select
             value={status}
             onChange={(e) => setStatus(e.target.value)}
-            className="pl-9 pr-9 py-3 bg-white border border-gray-200 rounded-xl text-sm text-gray-600 outline-none focus:border-[#7562D9] appearance-none"
+            className="pl-9 pr-9 py-3 bg-white border border-gray-200 rounded-xl text-sm text-gray-600 outline-none focus:border-[#1E3B2F] appearance-none"
           >
             <option value="All">All statuses</option>
             <option value="Planning">Planning</option>
@@ -52,7 +52,7 @@ function ProjectFilters({
             aria-label="Grid view"
             className={`p-2 rounded-lg ${
               view === "grid"
-                ? "bg-[#7562D9] text-white"
+                ? "bg-[#1E3B2F] text-white"
                 : "text-gray-400 hover:bg-gray-50"
             }`}
           >
@@ -65,7 +65,7 @@ function ProjectFilters({
             aria-label="List view"
             className={`p-2 rounded-lg ${
               view === "list"
-                ? "bg-[#7562D9] text-white"
+                ? "bg-[#1E3B2F] text-white"
                 : "text-gray-400 hover:bg-gray-50"
             }`}
           >

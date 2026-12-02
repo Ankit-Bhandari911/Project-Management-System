@@ -35,10 +35,10 @@ const navigation = [
 
 export default function Sidebar() {
   return (
-    <aside className="fixed left-0 top-0 z-40 hidden h-screen w-65 flex-col bg-[#202438] text-white lg:flex">
+    <aside className="fixed left-0 top-0 z-40 hidden h-screen w-65 flex-col bg-[#1E3B2F] text-white lg:flex">
       {/* Logo */}
       <div className="flex h-19 items-center gap-3 border-b border-white/10 px-6">
-        <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#7562D9]">
+        <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F4EAD5] text-[#1E3B2F]">
           <Layers size={23} />
         </div>
 
@@ -49,7 +49,7 @@ export default function Sidebar() {
       <div className="px-4 pt-6">
         <button className="flex w-full items-center justify-between rounded-xl border border-white/10 bg-white/5 p-3 hover:bg-white/10">
           <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-500">
+            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#F4EAD5] text-[#1E3B2F]">
               W
             </div>
 
@@ -82,7 +82,7 @@ export default function Sidebar() {
                     className={({ isActive }) =>
                       `flex w-full items-center gap-3 rounded-lg px-3 py-3 text-sm transition ${
                         isActive
-                          ? "bg-[#7562D9] text-white shadow-lg shadow-indigo-950/20"
+                          ? "bg-[#F4EAD5] text-[#1E3B2F] shadow-lg shadow-black/10"
                           : "text-gray-400 hover:bg-white/5 hover:text-white"
                       }`
                     }
@@ -101,7 +101,7 @@ export default function Sidebar() {
       <div className="px-4 pb-5">
         <div className="rounded-xl border border-white/10 bg-white/5 p-4">
           <div className="mb-3 flex items-center gap-2">
-            <div className="rounded-lg bg-indigo-500/20 p-2 text-indigo-300">
+            <div className="rounded-lg bg-[#F4EAD5]/20 p-2 text-[#F4EAD5]">
               <Layers size={18} />
             </div>
 
@@ -112,7 +112,7 @@ export default function Sidebar() {
             Unlock more projects and powerful team features.
           </p>
 
-          <button className="w-full rounded-lg bg-[#7562D9] py-2.5 text-sm font-semibold hover:bg-[#6652CC]">
+          <button className="w-full rounded-lg bg-[#F4EAD5] py-2.5 text-sm font-semibold text-[#1E3B2F] hover:bg-[#F6F7EB]">
             Explore Plans
           </button>
         </div>

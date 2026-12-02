@@ -24,7 +24,7 @@ export default function TaskList({ tasks }) {
           </p>
         </div>
 
-        <button className="text-sm font-semibold text-[#7562D9] hover:text-indigo-800">
+        <button className="text-sm font-semibold text-[#1E3B2F] hover:text-[#152B21]">
           View all
         </button>
       </div>

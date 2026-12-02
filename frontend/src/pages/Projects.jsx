@@ -50,8 +50,8 @@ function Projects() {
       title: "Total Projects",
       value: projects.length,
       icon: FolderKanban,
-      iconColor: "text-[#7562D9]",
-      iconBg: "bg-purple-50",
+      iconColor: "text-[#1E3B2F]",
+      iconBg: "bg-[#F4EAD5]",
     },
     {
       title: "In Progress",
@@ -142,7 +142,7 @@ function Projects() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F8F9FC]">
+    <div className="min-h-screen bg-[#F6F7EB]">
       <Sidebar />
 
       <div className="lg:ml-64 min-h-screen">
@@ -155,10 +155,10 @@ function Projects() {
               <div className="flex items-center gap-2 text-sm text-gray-400 mb-2">
                 <span>Workspace</span>
                 <span>/</span>
-                <span className="text-[#7562D9]">Projects</span>
+                <span className="text-[#1E3B2F]">Projects</span>
               </div>
 
-              <h1 className="text-2xl sm:text-3xl font-bold text-[#202438]">
+              <h1 className="text-2xl sm:text-3xl font-bold text-[#1E3B2F]">
                 Projects
               </h1>
 
@@ -170,7 +170,7 @@ function Projects() {
             <button
               type="button"
               onClick={handleCreate}
-              className="inline-flex items-center justify-center gap-2 bg-[#7562D9] hover:bg-[#6250C7] text-white font-semibold px-5 py-3 rounded-xl shadow-lg shadow-[#7562D9]/20 transition"
+              className="inline-flex items-center justify-center gap-2 bg-[#1E3B2F] hover:bg-[#152B21] text-white font-semibold px-5 py-3 rounded-xl shadow-lg shadow-[#1E3B2F]/20 transition"
             >
               <Plus size={19} />
               Create Project
@@ -197,7 +197,7 @@ function Projects() {
                     </div>
                   </div>
 
-                  <h2 className="text-3xl font-bold text-[#202438] mt-4">
+                  <h2 className="text-3xl font-bold text-[#1E3B2F] mt-4">
                     {item.value.toString().padStart(2, "0")}
                   </h2>
                 </div>
@@ -219,7 +219,7 @@ function Projects() {
 
           {/* Results heading */}
           <div className="flex items-center justify-between mb-4">
-            <h2 className="font-semibold text-[#202438]">
+            <h2 className="font-semibold text-[#1E3B2F]">
               All Projects
               <span className="text-gray-400 font-normal ml-2">
                 ({filteredProjects.length})
@@ -248,11 +248,11 @@ function Projects() {
             </div>
           ) : (
             <div className="bg-white border border-gray-100 rounded-2xl p-12 text-center">
-              <div className="w-16 h-16 bg-purple-50 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                <FolderOpen size={28} className="text-[#7562D9]" />
+              <div className="w-16 h-16 bg-[#F4EAD5] rounded-2xl flex items-center justify-center mx-auto mb-4">
+                <FolderOpen size={28} className="text-[#1E3B2F]" />
               </div>
 
-              <h3 className="font-semibold text-[#202438] text-lg">
+              <h3 className="font-semibold text-[#1E3B2F] text-lg">
                 No projects found
               </h3>
 
@@ -266,7 +266,7 @@ function Projects() {
                   setSearch("");
                   setStatus("All");
                 }}
-                className="text-[#7562D9] font-semibold text-sm mt-4 hover:underline"
+                className="text-[#1E3B2F] font-semibold text-sm mt-4 hover:underline"
               >
                 Clear filters
               </button>

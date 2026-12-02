@@ -3,14 +3,14 @@ import { Check, Trash2, Calendar } from "lucide-react";
 
 function TaskItem({ task, onToggle, onDelete }) {
   return (
-    <div className="flex items-center justify-between gap-3 p-4 bg-white border border-gray-100 rounded-xl hover:border-purple-200 transition">
+    <div className="flex items-center justify-between gap-3 p-4 bg-white border border-gray-100 rounded-xl hover:border-[#F4EAD5] transition">
       <div className="flex items-center gap-3 min-w-0">
         <button
           onClick={() => onToggle(task.id)}
           className={`w-5 h-5 rounded-md border flex items-center justify-center shrink-0 transition ${
             task.completed
-              ? "bg-purple-600 border-purple-600 text-white"
-              : "border-gray-300 hover:border-purple-500"
+              ? "bg-[#1E3B2F] border-[#1E3B2F] text-white"
+              : "border-gray-300 hover:border-[#1E3B2F]"
           }`}
           aria-label={task.completed ? "Mark incomplete" : "Mark complete"}
         >

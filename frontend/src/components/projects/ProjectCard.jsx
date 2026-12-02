@@ -12,7 +12,7 @@ function ProjectCard({ project, onEdit, onDelete, onOpen }) {
   const statusStyles = {
     "In Progress": "bg-blue-50 text-blue-600",
     Completed: "bg-green-50 text-green-600",
-    Planning: "bg-purple-50 text-purple-600",
+    Planning: "bg-[#F4EAD5] text-[#1E3B2F]",
     "On Hold": "bg-orange-50 text-orange-600",
   };
 
@@ -34,7 +34,7 @@ function ProjectCard({ project, onEdit, onDelete, onOpen }) {
           </div>
 
           <div className="min-w-0">
-            <h3 className="font-semibold text-[#202438] truncate">
+            <h3 className="font-semibold text-[#1E3B2F] truncate">
               {project.name}
             </h3>
             <p className="text-xs text-gray-400 mt-1">
@@ -94,7 +94,7 @@ function ProjectCard({ project, onEdit, onDelete, onOpen }) {
           <span className="text-xs font-medium text-gray-500">
             Project progress
           </span>
-          <span className="text-xs font-semibold text-[#202438]">
+          <span className="text-xs font-semibold text-[#1E3B2F]">
             {progress}%
           </span>
         </div>
@@ -154,7 +154,7 @@ function ProjectCard({ project, onEdit, onDelete, onOpen }) {
         <button
           type="button"
           onClick={() => onOpen(project)}
-          className="flex items-center gap-1 text-sm font-semibold text-[#7562D9] hover:text-[#5945C4]"
+          className="flex items-center gap-1 text-sm font-semibold text-[#1E3B2F] hover:text-[#152B21]"
         >
           View <ArrowUpRight size={16} />
         </button>

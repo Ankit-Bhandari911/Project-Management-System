@@ -15,7 +15,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
         duration: 3000,
         style: {
           borderRadius: "12px",
-          background: "#202438",
+          background: "#1E3B2F",
           color: "#fff",
         },
       }}

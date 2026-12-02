@@ -2,12 +2,12 @@ import { CheckCircle2, Zap } from "lucide-react";
 
 function AuthLayout({ children, title, subtitle }) {
   return (
-    <div className="min-h-screen bg-[#F8F9FC] flex">
+    <div className="min-h-screen bg-[#F6F7EB] flex">
       {/* Left branding panel */}
-      <div className="hidden lg:flex lg:w-1/2 bg-[#202438] text-white p-12 flex-col justify-between">
+      <div className="hidden lg:flex lg:w-1/2 bg-[#1E3B2F] text-white p-12 flex-col justify-between">
         <div>
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-[#7562D9] flex items-center justify-center">
+            <div className="w-10 h-10 rounded-xl bg-[#F4EAD5] text-[#1E3B2F] flex items-center justify-center">
               <Zap size={23} />
             </div>
             <span className="text-2xl font-bold">TaskFlow</span>
@@ -15,7 +15,7 @@ function AuthLayout({ children, title, subtitle }) {
         </div>
 
         <div className="max-w-lg">
-          <p className="text-[#A99CF5] font-semibold mb-4">
+          <p className="text-[#F4EAD5] font-semibold mb-4">
             WORK SMARTER. ACHIEVE MORE.
           </p>
 
@@ -35,7 +35,7 @@ function AuthLayout({ children, title, subtitle }) {
               "Collaborate with your entire team",
             ].map((item) => (
               <div key={item} className="flex items-center gap-3">
-                <CheckCircle2 className="text-[#A99CF5]" size={20} />
+                <CheckCircle2 className="text-[#F4EAD5]" size={20} />
                 <span className="text-gray-200">{item}</span>
               </div>
             ))}
@@ -51,16 +51,16 @@ function AuthLayout({ children, title, subtitle }) {
       <div className="flex-1 flex items-center justify-center p-6 sm:p-10">
         <div className="w-full max-w-md">
           <div className="lg:hidden flex items-center justify-center gap-2 mb-10">
-            <div className="w-9 h-9 rounded-lg bg-[#7562D9] text-white flex items-center justify-center">
+            <div className="w-9 h-9 rounded-lg bg-[#1E3B2F] text-white flex items-center justify-center">
               <Zap size={21} />
             </div>
-            <span className="text-2xl font-bold text-[#202438]">
+            <span className="text-2xl font-bold text-[#1E3B2F]">
               TaskFlow
             </span>
           </div>
 
           <div className="mb-8">
-            <h2 className="text-3xl font-bold text-[#202438]">
+            <h2 className="text-3xl font-bold text-[#1E3B2F]">
               {title}
             </h2>
             <p className="text-gray-500 mt-2">{subtitle}</p>

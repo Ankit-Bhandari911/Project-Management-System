@@ -22,8 +22,8 @@ const stats = [
     value: "12",
     change: "+12%",
     icon: FolderKanban,
-    iconColor: "text-indigo-600",
-    iconBg: "bg-indigo-50",
+    iconColor: "text-[#1E3B2F]",
+    iconBg: "bg-[#F4EAD5]",
   },
   {
     title: "Active Tasks",
@@ -59,26 +59,26 @@ const projects = [
     description: "Design & Development",
     progress: 75,
     status: "In Progress",
-    color: "#7562D9",
+    color: "#1E3B2F",
     dueDate: "Dec 10, 2026",
     members: [
       {
         name: "John Doe",
         initials: "JD",
-        bg: "#E0E7FF",
-        text: "#4338CA",
+        bg: "#F4EAD5",
+        text: "#1E3B2F",
       },
       {
         name: "Sarah",
         initials: "SA",
-        bg: "#FCE7F3",
-        text: "#BE185D",
+        bg: "#F6F7EB",
+        text: "#1E3B2F",
       },
       {
         name: "Mike",
         initials: "MK",
-        bg: "#D1FAE5",
-        text: "#047857",
+        bg: "#1E3B2F",
+        text: "#F4EAD5",
       },
     ],
   },
@@ -87,20 +87,20 @@ const projects = [
     description: "Mobile App Development",
     progress: 45,
     status: "In Progress",
-    color: "#0D9488",
+    color: "#F4EAD5",
     dueDate: "Dec 18, 2026",
     members: [
       {
         name: "Alex",
         initials: "AL",
-        bg: "#FEF3C7",
-        text: "#92400E",
+        bg: "#F4EAD5",
+        text: "#1E3B2F",
       },
       {
         name: "Ankit",
         initials: "JD",
-        bg: "#E0E7FF",
-        text: "#4338CA",
+        bg: "#F6F7EB",
+        text: "#1E3B2F",
       },
     ],
   },
@@ -109,20 +109,20 @@ const projects = [
     description: "Marketing & Branding",
     progress: 100,
     status: "Completed",
-    color: "#D97706",
+    color: "#F6F7EB",
     dueDate: "Nov 20, 2026",
     members: [
       {
         name: "Sarah",
         initials: "SA",
-        bg: "#FCE7F3",
-        text: "#BE185D",
+        bg: "#F4EAD5",
+        text: "#1E3B2F",
       },
       {
         name: "Mike",
         initials: "MK",
-        bg: "#D1FAE5",
-        text: "#047857",
+        bg: "#1E3B2F",
+        text: "#F4EAD5",
       },
     ],
   },
@@ -191,7 +191,7 @@ const activities = [
     target: "Sarah Adams",
     time: "3 hours ago",
     initials: "JD",
-    color: "bg-indigo-100 text-indigo-600",
+    color: "bg-[#F4EAD5] text-[#1E3B2F]",
   },
   {
     id: 4,
@@ -206,7 +206,7 @@ const activities = [
 
 export default function Dashboard() {
   return (
-    <div className="min-h-screen bg-[#F8F9FC]">
+    <div className="min-h-screen bg-[#F6F7EB]">
       {/* Sidebar */}
       <Sidebar />
 
@@ -219,9 +219,9 @@ export default function Dashboard() {
           {/* Welcome section */}
           <section className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
             <div>
-              <p className="text-sm font-medium text-[#7562D9]">OVERVIEW</p>
+              <p className="text-sm font-medium text-[#1E3B2F]">OVERVIEW</p>
 
-              <h1 className="mt-2 text-2xl font-bold tracking-tight text-[#202438] sm:text-3xl">
+              <h1 className="mt-2 text-2xl font-bold tracking-tight text-[#1E3B2F] sm:text-3xl">
                 Welcome back, Ankit Bhandari!
               </h1>
 
@@ -230,7 +230,7 @@ export default function Dashboard() {
               </p>
             </div>
 
-            <button className="flex items-center justify-center gap-2 rounded-xl bg-[#7562D9] px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-200 transition hover:bg-[#6652CC]">
+            <button className="flex items-center justify-center gap-2 rounded-xl bg-[#1E3B2F] px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-[#1E3B2F]/10 transition hover:bg-[#152B21]">
               <Plus size={19} />
               Create Project
             </button>
@@ -239,7 +239,7 @@ export default function Dashboard() {
           {/* Statistics */}
           <section>
             <div className="mb-4">
-              <h2 className="text-lg font-bold text-[#202438]">
+              <h2 className="text-lg font-bold text-[#1E3B2F]">
                 Workspace Overview
               </h2>
               <p className="mt-1 text-sm text-gray-400">
@@ -258,7 +258,7 @@ export default function Dashboard() {
           <section>
             <div className="mb-5 flex items-center justify-between">
               <div>
-                <h2 className="text-lg font-bold text-[#202438]">
+                <h2 className="text-lg font-bold text-[#1E3B2F]">
                   Recent Projects
                 </h2>
                 <p className="mt-1 text-sm text-gray-400">
@@ -266,7 +266,7 @@ export default function Dashboard() {
                 </p>
               </div>
 
-              <button className="flex items-center gap-1 text-sm font-semibold text-[#7562D9] hover:text-indigo-800">
+              <button className="flex items-center gap-1 text-sm font-semibold text-[#1E3B2F] hover:text-[#152B21]">
                 View all
                 <ArrowUpRight size={16} />
               </button>
